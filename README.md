@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Seunghan 👋
+# Hi, I'm S 👋
 
 🎓 Woosong University
 
