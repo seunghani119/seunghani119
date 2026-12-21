@@ -2,26 +2,73 @@
 
 # Hi, I'm S 👋
 
-🎓 Woosong University
+**AI·빅데이터학과** @ Woosong University
+
+내 컴퓨터 안에서 돌아가는 AI를 만들고, 직접 재 보면서 고칩니다.
+
+[![Gmail](https://img.shields.io/badge/Gmail-seunghani119%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:seunghani119@gmail.com)
 
 </div>
 
-## About Me
-🌱 Learning **C · C++ · C# · WPF · XAML**, **Machine Learning (Python)**
+---
 
-## What I'm Learning With
+## 🔨 지금 만드는 것
+
+### [stt_qwen_test](https://github.com/seunghani119/stt_qwen_test) · 실시간 회의 자막
+
+마이크로 들어온 말을 바로 자막으로 띄우고, 누가 말했는지 나누고, 잡담은 빼고 저장한 뒤 번역까지 합니다.
+인터넷 없이 GPU 한 장(RTX 3070 8GB)으로 돌아가고, 노트북은 Tailscale로 붙어서 자막만 받아 봅니다.
+
+```
+마이크 ─▶ Cohere STT ─▶ Nemotron + ERes2Net ─▶ Qwen3.5-4B ─▶ Hy-MT2
+          (받아쓰기)     (화자 분리·인식)        (잡담 거르기)   (번역)
+```
+
+- 모델 5개를 VRAM 7GB 안에 맞추려고 양자화 버전을 직접 비교해서 골랐습니다
+- 번역 모델 6종을 회의 문장 414개와 시험 문제 36개로 비교해 Hy-MT2-1.8B로 정했습니다
+- 서버(Windows)와 클라이언트(Mac)를 나눠서 WebSocket으로 주고받습니다
+
+---
+
+## 📂 프로젝트
+
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [**TodayDo**](https://github.com/seunghani119/TodayDo_Team4) | 일정에 활동 장소의 기상청 예보를 붙이고 AI가 준비물을 알려 주는 일정 관리 프로그램 · SW중심대학 경진대회 출품, 팀장 | C#, WPF |
+| [**AI 포트폴리오 챗봇**](https://github.com/seunghani119/ai-portfolio-chatbot) | 내 포트폴리오 자료에서 찾아 면접 답변처럼 대신 답하는 RAG 챗봇, 로컬 실행이라 비용 0원 | LangChain, Chroma, Ollama, Streamlit |
+| [**고객 이탈 예측**](https://github.com/seunghani119/11_12_churn_prediction) | 로지스틱 회귀·결정 트리·앙상블을 교차 검증과 그리드 서치로 비교 | scikit-learn, pandas |
+| [**학생 관리 REST API**](https://github.com/seunghani119/BIT_StudentRestApi_1126) | ASP.NET Core로 만든 학생 정보 API 서버 | C#, ASP.NET Core |
+| [**혼공머신 정리노트**](https://github.com/seunghani119/HG_Code) | 『혼자 공부하는 머신러닝+딥러닝』 7~9장 (신경망, CNN, RNN)을 Keras 3로 다시 짠 기록 | Keras |
+
+---
+
+## 🛠 기술
+
+**AI · 데이터**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-000000?style=flat-square&logo=meta&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**앱 · 서버**
+
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![WPF](https://img.shields.io/badge/WPF-0C54C2?style=flat-square)
-![XAML](https://img.shields.io/badge/XAML-0C54C2?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+**도구**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-## Contact
-[![Gmail](https://img.shields.io/badge/Gmail-seunghani119%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:seunghani119@gmail.com)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
