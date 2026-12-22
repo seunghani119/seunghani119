@@ -3,8 +3,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20S%20👋&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=AI·빅데이터학과%20@%20Woosong%20University&descAlignY=60&descSize=18" width="100%"/>
 
 <a href="https://github.com/seunghani119/stt_qwen_test">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=76B900&center=true&vCenter=true&width=640&lines=Offline+AI+on+a+single+RTX+3070;5+models+%C2%B7+7GB+VRAM+%C2%B7+No+cloud+API;Speech+%E2%86%92+Subtitles+%E2%86%92+Translation%2C+live" alt="typing"/>
-</a>
 
 ### 클라우드 없이, 내 GPU 한 장으로 돌아가는 AI를 만듭니다.
 ### 감으로 고르지 않고, 직접 재서 고릅니다.
