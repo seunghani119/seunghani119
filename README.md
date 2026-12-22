@@ -9,9 +9,6 @@
 ### 클라우드 없이, 내 GPU 한 장으로 돌아가는 AI를 만듭니다.
 ### 감으로 고르지 않고, 직접 재서 고릅니다.
 
-![GPU](https://img.shields.io/badge/GPU-RTX%203070%208GB-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Models](https://img.shields.io/badge/Models-5%20in%207GB%20VRAM-FF6F00?style=for-the-badge&logo=huggingface&logoColor=white)
-![Cloud](https://img.shields.io/badge/Cloud%20API-0-1C3C3C?style=for-the-badge&logo=icloud&logoColor=white)
 
 [![Gmail](https://img.shields.io/badge/Gmail-seunghani119%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:seunghani119@gmail.com)
 
